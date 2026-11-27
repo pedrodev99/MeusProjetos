@@ -1,0 +1,59 @@
+:root {
+  --fundo: #0f172a;
+  --bloco: #1e293b;
+  --texto: #e2e8f0;
+  --destaque: #38bdf8;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+header, main {
+    max-width: 70%;
+    margin: auto;
+}
+
+header {
+    background-color: var(--bloco);
+    border-radius: 200px;
+    box-shadow: 2px 2px 6px rgba(17, 17, 17, 0.651);
+    text-align: center;
+    font-size: 15pt;
+    font-family: "Noto Sans", sans-serif;
+}
+
+p {
+    font-family: "Noto Sans", sans-serif;
+}
+
+h2 {
+    background-color: var(--bloco);
+    padding: 4px;
+    border-radius: 10pt;
+    border-left: 4px solid var(--destaque);
+}    
+
+a {
+    color: var(--destaque);
+    text-decoration: none;
+}
+
+a:visited {
+    color: var(--destaque);
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+#copy {
+    border-radius: 6px;
+    padding: 2px;
+    text-align: center;
+    background-color: var(--bloco);
+    width: 300px;
+    margin: auto;
+    margin-top: 25pt;
+}
