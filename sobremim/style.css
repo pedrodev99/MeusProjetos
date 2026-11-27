@@ -33,7 +33,13 @@ h2 {
     padding: 4px;
     border-radius: 10pt;
     border-left: 4px solid var(--destaque);
-}    
+}
+
+.links {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
 
 a {
     color: var(--destaque);
