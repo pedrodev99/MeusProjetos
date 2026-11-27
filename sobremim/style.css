@@ -41,6 +41,38 @@ h2 {
     justify-content: center;
 }
 
+.cartoes {
+    color: var(--texto);
+    margin-top: 20px;
+    display: flex;
+    gap: 9px;
+}
+
+.tituloCard {
+    color: #38bdf8;
+}
+
+#lvtech {
+    background-color: var(--bloco);
+    border-radius: 20px;
+    padding: 7px;
+    flex: 1;
+}
+
+#estudos {
+    background-color: var(--bloco);
+    border-radius: 20px;
+    padding: 7px;
+    flex: 1;
+}
+
+#projetos {
+    background-color: var(--bloco);
+    border-radius: 20px;
+    padding: 7px;
+    flex: 1;
+}
+
 a {
     color: var(--destaque);
     text-decoration: none;
@@ -59,7 +91,7 @@ a:hover {
     padding: 2px;
     text-align: center;
     background-color: var(--bloco);
-    width: 300px;
+    max-width: 400px;
     margin: auto;
     margin-top: 25pt;
 }
