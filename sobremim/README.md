@@ -1,12 +1,12 @@
 # Sobre mim
 
-Minha primeira página feita só com HTML.
+Página pessoal feita com HTML e CSS.
 
 ## O que usei
 
-- Títulos e parágrafos
-- Listas
-- Links
+- HTML: títulos, parágrafos, listas e links
+- Tags semânticas: header, main e footer
+- CSS: variáveis de cor, fonte do Google Fonts e conteúdo centralizado
 
 ## Como ver
 
