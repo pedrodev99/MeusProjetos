@@ -8,10 +8,10 @@
 body {
   background-color: var(--fundo);
   color: var(--texto);
+  font-family: "Noto Sans", sans-serif;
 }
 
-header,
-main {
+header, main {
   max-width: 70%;
   margin: auto;
 }
@@ -21,12 +21,7 @@ header {
   border-radius: 200px;
   box-shadow: 2px 2px 6px rgba(17, 17, 17, 0.651);
   text-align: center;
-  font-size: 15pt;
-  font-family: "Noto Sans", sans-serif;
-}
-
-p {
-  font-family: "Noto Sans", sans-serif;
+  font-size: 1.25rem;
 }
 
 h2 {
@@ -49,7 +44,7 @@ h2 {
 }
 
 .titulo-card {
-  color: #38bdf8;
+  color: var(--destaque);
 }
 
 .conteudo-cartao {
@@ -64,10 +59,6 @@ a {
   text-decoration: none;
 }
 
-a:visited {
-  color: var(--destaque);
-}
-
 a:hover {
   text-decoration: underline;
 }
@@ -78,6 +69,5 @@ footer {
   text-align: center;
   background-color: var(--bloco);
   max-width: 400px;
-  margin: auto;
-  margin-top: 25pt;
+  margin: 10px auto 0;
 }
