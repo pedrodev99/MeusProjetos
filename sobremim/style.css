@@ -31,9 +31,9 @@ h2 {
   border-left: 4px solid var(--destaque);
 }
 
-.links {
+.links nav {
   display: flex;
-  gap: 8px;
+  gap: 20px;
   justify-content: center;
 }
 
