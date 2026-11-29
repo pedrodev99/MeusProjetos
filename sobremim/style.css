@@ -5,6 +5,8 @@
   --destaque: #38bdf8;
 }
 
+
+
 body {
     background-color: var(--fundo);
     color: var(--texto);
@@ -52,26 +54,12 @@ h2 {
     color: #38bdf8;
 }
 
-#lvtech {
+.conteudoCartao {
     background-color: var(--bloco);
     border-radius: 20px;
     padding: 7px;
     flex: 1;
-}
-
-#estudos {
-    background-color: var(--bloco);
-    border-radius: 20px;
-    padding: 7px;
-    flex: 1;
-}
-
-#projetos {
-    background-color: var(--bloco);
-    border-radius: 20px;
-    padding: 7px;
-    flex: 1;
-}
+    }
 
 a {
     color: var(--destaque);
