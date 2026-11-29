@@ -5,81 +5,79 @@
   --destaque: #38bdf8;
 }
 
-
-
 body {
-    background-color: var(--fundo);
-    color: var(--texto);
+  background-color: var(--fundo);
+  color: var(--texto);
 }
 
-header, main {
-    max-width: 70%;
-    margin: auto;
+header,
+main {
+  max-width: 70%;
+  margin: auto;
 }
 
 header {
-    background-color: var(--bloco);
-    border-radius: 200px;
-    box-shadow: 2px 2px 6px rgba(17, 17, 17, 0.651);
-    text-align: center;
-    font-size: 15pt;
-    font-family: "Noto Sans", sans-serif;
+  background-color: var(--bloco);
+  border-radius: 200px;
+  box-shadow: 2px 2px 6px rgba(17, 17, 17, 0.651);
+  text-align: center;
+  font-size: 15pt;
+  font-family: "Noto Sans", sans-serif;
 }
 
 p {
-    font-family: "Noto Sans", sans-serif;
+  font-family: "Noto Sans", sans-serif;
 }
 
 h2 {
-    background-color: var(--bloco);
-    padding: 4px;
-    border-radius: 10pt;
-    border-left: 4px solid var(--destaque);
+  background-color: var(--bloco);
+  padding: 4px;
+  border-radius: 10pt;
+  border-left: 4px solid var(--destaque);
 }
 
 .links {
-    display: flex;
-    gap: 8px;
-    justify-content: center;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
 }
 
 .cartoes {
-    color: var(--texto);
-    margin-top: 20px;
-    display: flex;
-    gap: 9px;
+  margin-top: 20px;
+  display: flex;
+  gap: 9px;
 }
 
-.tituloCard {
-    color: #38bdf8;
+.titulo-card {
+  color: #38bdf8;
 }
 
-.conteudoCartao {
-    background-color: var(--bloco);
-    border-radius: 20px;
-    padding: 7px;
-    flex: 1;
-    }
+.conteudo-cartao {
+  background-color: var(--bloco);
+  border-radius: 20px;
+  padding: 7px;
+  flex: 1;
+}
 
 a {
-    color: var(--destaque);
-    text-decoration: none;
+  color: var(--destaque);
+  text-decoration: none;
 }
 
 a:visited {
-    color: var(--destaque);
+  color: var(--destaque);
 }
 
 a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
-#copy {
-    border-radius: 6px;
-    padding: 2px;
-    text-align: center;
-    background-color: var(--bloco);
-    max-width: 400px;
-    margin: auto;
-    margin-top: 25pt;
+footer {
+  border-radius: 6px;
+  padding: 2px;
+  text-align: center;
+  background-color: var(--bloco);
+  max-width: 400px;
+  margin: auto;
+  margin-top: 25pt;
 }
